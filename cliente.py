@@ -110,7 +110,7 @@ class Cliente(Persona):
 
     def actualizar_estado_vip(self, es_vip: bool) -> None:
         """
-        Actualiza el estado VIP del cliente (método alternativo al setter)
+        Actualiza el estado VIP del cliente (metodo alternativo al setter)
 
         Args:
             es_vip (bool): Nuevo estado VIP

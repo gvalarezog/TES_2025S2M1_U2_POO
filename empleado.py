@@ -110,7 +110,7 @@ class Empleado(Persona):
 # Ejemplo de uso
 if __name__ == "__main__":
     try:
-        # Crear empleados usando el método de clase
+        # Crear empleados usando el metodo de clase
         empleado1 = Empleado(nombre="Juan Pérez", sueldo=50000)
         empleado2 = Empleado(nombre="María García", sueldo=60000)
         empleado3 = Empleado(nombre="Jose García", sueldo=63000, genero='M'

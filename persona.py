@@ -123,7 +123,7 @@ class Persona:
 
     def actualizar_direccion(self, nueva_direccion: str) -> None:
         """
-        Actualiza la dirección de la persona (método alternativo al setter)
+        Actualiza la dirección de la persona (metodo alternativo al setter)
 
         Args:
             nueva_direccion (str): Nueva dirección
@@ -139,7 +139,7 @@ class Persona:
 # Ejemplo de uso
 if __name__ == "__main__":
     try:
-        # Crear personas usando el método de clase
+        # Crear personas usando el metodo de clase
         persona1 = Persona("Ana Martínez", "Femenino", 25, "Calle Principal 123")
         persona2 = Persona("Carlos López", "Masculino", 16, "Avenida Central 456")
 
